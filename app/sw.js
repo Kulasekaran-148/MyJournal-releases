@@ -3,8 +3,8 @@
 // - Pages: from the network when online (a reload picks up a new version), else from the cache.
 // - Other files: from the cache; their names change with every build.
 // Only the app's own files are touched: Google sign-in and Drive requests pass straight through.
-const VERSION = '5861f1e7ba862f71'
-const FILES = ["apple-touch-icon.png","assets/es-Cbb-hHdu.js","assets/index-BcvAQcB3.css","assets/index-CitMWma_.js","assets/journal.worker-CSCFFo-Z.js","assets/pdfmake-ILKHxtgS.js","assets/selftest-5iRNSNtl.js","assets/selftest.worker-DbbdbHgM.js","assets/sqlite3-k2cTanUO.wasm","assets/sqlite3-opfs-async-proxy-DeAec6oc.js","assets/sqlite3-worker1-CHoMCXk9.js","assets/vfs_fonts-DenqACo9.js","assets/web-1y4zDSbt.js","favicon.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
+const VERSION = '2d5188454210736e'
+const FILES = ["apple-touch-icon.png","assets/es-DIhAAoS4.js","assets/index-BuWHfYfq.js","assets/index-CAvA7U2P.css","assets/journal.worker-C6iTBf3i.js","assets/pdfmake-74ahKkyC.js","assets/selftest-CyYqLF7O.js","assets/selftest.worker-DLYhlTf0.js","assets/sqlite3-k2cTanUO.wasm","assets/sqlite3-opfs-async-proxy-DeAec6oc.js","assets/sqlite3-worker1-CHoMCXk9.js","assets/vfs_fonts-DSNvl9J0.js","assets/web-DQwRmykU.js","favicon.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest"]
 const CACHE = `myjournal-${VERSION}`
 
 self.addEventListener('install', (event) => {
