@@ -1,0 +1,10 @@
+{
+  "version": "0.1.0",
+  "date": "2026-12-16",
+  "downloads": {
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.0/MyJournal-windows-setup.exe"
+  }
+}
