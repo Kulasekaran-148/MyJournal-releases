@@ -1,6 +1,34 @@
 {
  "releases": [
   {
+   "version": "0.5.2",
+   "date": "2026-12-19",
+   "notes": [
+    "While you write on a phone, the line you're typing stays in view above the keyboard.",
+    "Leaving the app in the middle of writing no longer makes a \"conflict copy\" of the page when you come back.",
+    "After unlocking, MyJournal goes back to where you were: the page you were writing, with the cursor where you left it.",
+    "Press and hold a page in the timeline to choose it, tap more to add them, then move them to the trash together. Undo brings them back."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.2/MyJournal.apk",
+     "sha256": "7b9c1d5b57af432e653b3f24f74d50d6bf2c9bea723e156e5d8d8da7b27ec8c8"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.2/MyJournal-linux.deb",
+     "sha256": "e2c4cdf514a3a2273e0eeeba4c538224e9e48494a0a567462d840366f63d0735"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.2/MyJournal-linux.AppImage",
+     "sha256": "abe1a5c7e78e07dca5901c2141fdced22ad3f280d7c4ff01a1deb5576e16400d"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.2/MyJournal-windows-setup.exe",
+     "sha256": "f64413551952065c85d408cf1219c4fb37c70ff1176733eb0b79ad0a502084c4"
+    }
+   }
+  },
+  {
    "version": "0.5.1",
    "date": "2026-12-19",
    "notes": [
