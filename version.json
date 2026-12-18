@@ -1,10 +1,11 @@
 {
-  "version": "0.4.0",
+  "version": "0.5.0",
   "date": "2026-12-18",
+  "notes": ["Colours: pick your own accent and background in Settings \u203a Appearance \u203a Colours. Choose from swatches, use HSL or RGB sliders, or type a hex code.", "Eight ready-made colour pairs to try, and Surprise me for two colours that go together. Dark and Light keep their own colours.", "Text, lines and cards follow the background, and the app warns you if the accent gets hard to read.", "Updates now download inside the app, with a progress bar. MyJournal only leaves the screen to install.", "Settings \u203a About \u203a What's new lists every version. On a computer you can also go back to an earlier version."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.4.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.4.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.4.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.4.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.0/MyJournal-windows-setup.exe"
   }
 }

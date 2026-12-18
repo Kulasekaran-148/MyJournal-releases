@@ -1,0 +1,174 @@
+{
+ "releases": [
+  {
+   "version": "0.5.0",
+   "date": "2026-12-18",
+   "notes": [
+    "Colours: pick your own accent and background in Settings › Appearance › Colours. Choose from swatches, use HSL or RGB sliders, or type a hex code.",
+    "Eight ready-made colour pairs to try, and Surprise me for two colours that go together. Dark and Light keep their own colours.",
+    "Text, lines and cards follow the background, and the app warns you if the accent gets hard to read.",
+    "Updates now download inside the app, with a progress bar. MyJournal only leaves the screen to install.",
+    "Settings › About › What's new lists every version. On a computer you can also go back to an earlier version."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.0/MyJournal.apk",
+     "sha256": "48d866a942dc0fe72c2d58f9f069b92e0c5fc87ba63833f26764281a46426fa4"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.0/MyJournal-linux.deb",
+     "sha256": "7591a6251bb40dad5f7ba12bb2524152a8924e710c9651e6067161d0624dceb2"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.0/MyJournal-linux.AppImage",
+     "sha256": "f04fbaf24ae89a02970545e20169b03d2e1ca73d6d7707da3a4c1b9b1f68651c"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.0/MyJournal-windows-setup.exe",
+     "sha256": "63280c0104e4c7afddfdb37884a04ca15d922ed9248f3274b2081a833f2685fb"
+    }
+   }
+  },
+  {
+   "version": "0.4.0",
+   "date": "2026-12-18",
+   "notes": [
+    "Light mode: choose Device, Dark or Light in Settings › Appearance, or tap the sun/moon button.",
+    "Photos and the full-screen viewer stay dark in both looks.",
+    "Android: the app uses the whole screen, behind the status and gesture bars, and the bar icons match your look."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.4.0/MyJournal.apk",
+     "sha256": "b5ff50f6c6395fec36be4adc4bfd58285f2dadfa32a744f5c97eb02fe6426e57"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.4.0/MyJournal-linux.deb",
+     "sha256": "d5355c14260b19f2aed70e07e017a1e05f688606222ebdeb111523dfd6726cc4"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.4.0/MyJournal-linux.AppImage",
+     "sha256": "f8f307a8cc93642877175acada308cfb011fe064431313c7db731c9daa683321"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.4.0/MyJournal-windows-setup.exe",
+     "sha256": "bcf4201ba96ce09d017918ae6a05960bc25c16c327e63828bb76e97ab5c0ba3e"
+    }
+   }
+  },
+  {
+   "version": "0.3.0",
+   "date": "2026-12-18",
+   "notes": [
+    "A new lock screen: a number pad for your PIN, and pattern unlock. Fingerprint and password work as before.",
+    "New first-run screens, with clear rules for a strong password.",
+    "Settings redesigned as simple lists. Make a PDF and Restore from a backup have their own screens.",
+    "Day page: the More menu is a sheet at the bottom, and you can move a page to another journal from it.",
+    "The calendar shows the days of the next and previous months; search filters and the trash are clearer."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.3.0/MyJournal.apk",
+     "sha256": "1e437dc3f7f60f819b20ec1caecc329b50017486ca90ff9b90551755748c6514"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.3.0/MyJournal-linux.deb",
+     "sha256": "a21f966618fabb7708f81d0fbfb4c134cb7fe00ec3ca5d0e3dcfb4a8d42905d3"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.3.0/MyJournal-linux.AppImage",
+     "sha256": "e21b5d109bbe56f6a90ddacc5d217b9da95797175038136b6c6b6a9838368f04"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.3.0/MyJournal-windows-setup.exe",
+     "sha256": "c84443fbcd7d631995108b9645d88d0373ac881252dffc917df86eab09493390"
+    }
+   }
+  },
+  {
+   "version": "0.2.0",
+   "date": "2026-12-18",
+   "notes": [
+    "A new look, Night paper: warm dark paper, cream text and one amber accent, on every screen.",
+    "Pages can have a title, and a primary photo that the timeline shows.",
+    "Tags come from the #words you write.",
+    "Search with several words finds that exact phrase.",
+    "No manual lock button: MyJournal locks when idle, and when you leave the app."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.2.0/MyJournal.apk",
+     "sha256": "bdd588b5c5c93ce28a0efd9e727e79f986a4819f0ee4aa735148de68d6a647b3"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.2.0/MyJournal-linux.deb",
+     "sha256": "4c5cfbf8a9d26c2ee3244b3eb1eb39fd725e24d31795bbf06db297d7346daddb"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.2.0/MyJournal-linux.AppImage",
+     "sha256": "89bdcd5b46eb54f1b62a65795f3be5b4e10eb625dd96bf9b30f8c478d06b9bd9"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.2.0/MyJournal-windows-setup.exe",
+     "sha256": "9aa5b85505214dc6c0e429c5ced94d54686108667b5ff2e829c7eb83d4c7f32a"
+    }
+   }
+  },
+  {
+   "version": "0.1.1",
+   "date": "2026-12-16",
+   "notes": [
+    "A page's photos and videos show in a carousel above the text. Tap one to see it full screen.",
+    "Fixed: tapping next to a photo no longer turns it into text."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.1/MyJournal.apk",
+     "sha256": "aee2e5c64e8c88c41e97ec5344ac9b8ac2236008b7027622e596495db9ac6376"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.1/MyJournal-linux.deb",
+     "sha256": "a8c843feb20485bbd4bb388e8f31f082c898d9c5b059af406917f65184d704c1"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.1/MyJournal-linux.AppImage",
+     "sha256": "051261292d6ee30668002d54872abbe70f5cf1932923c7c1422ab88826c92e21"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.1/MyJournal-windows-setup.exe",
+     "sha256": "d27143967079a4f3cda54242ad8626fb3b3fa6ce4217706127cc41f9e40b7014"
+    }
+   }
+  },
+  {
+   "version": "0.1.0",
+   "date": "2026-12-16",
+   "notes": [
+    "The first release: a private, end-to-end encrypted journal for Android, Linux, Windows and the web.",
+    "One page per day per journal, with photos, videos, tags and moods.",
+    "Timeline, calendar, On this day, and search with filters.",
+    "Password, recovery code, PIN and fingerprint unlock.",
+    "Sync between devices through your own Google Drive; nothing there can be read without your password.",
+    "Weekly encrypted backups on a PC, exports, restore, and a PDF of any date range."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.0/MyJournal.apk",
+     "sha256": "1ba6a854abcd1ec4657a53de329451b841ad78abaf7af3a1ed134ec471a75c39"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.0/MyJournal-linux.deb",
+     "sha256": "26adeeab2b97bf443c99431e5e5ae82d42266204961349bb275f5ab99e6393eb"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.0/MyJournal-linux.AppImage",
+     "sha256": "0ea696a5cbfec801268d2a993f39a28b6b7ec701262d14908346df5187aa18df"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.1.0/MyJournal-windows-setup.exe",
+     "sha256": "503e07a1317bf182079d5327e9879bb304b998cc25861214debc6a0661914b70"
+    }
+   }
+  }
+ ]
+}
