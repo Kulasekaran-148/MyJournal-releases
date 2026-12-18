@@ -1,6 +1,31 @@
 {
  "releases": [
   {
+   "version": "0.5.1",
+   "date": "2026-12-19",
+   "notes": [
+    "MyJournal has its own logo: on the app icon, the start-up screen, the lock screen, the sidebar and in Settings › About."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.1/MyJournal.apk",
+     "sha256": "d59336fddcde4b22ce97876aed9ef74ec7b78cf3d53a6d8d8fff37f6a6db7d15"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.1/MyJournal-linux.deb",
+     "sha256": "4160d6d6cdfe04a0db1faa7a04b5f05062b6815897602213cd603562a99c8634"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.1/MyJournal-linux.AppImage",
+     "sha256": "e007306dfc0574e7a5d8102ada480ad6e2351ce254a592333264b4b9dcec8514"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.1/MyJournal-windows-setup.exe",
+     "sha256": "7418d5a9cdf9cb1110569e323c4c009904d7eea6598f15023f5844d53d25770b"
+    }
+   }
+  },
+  {
    "version": "0.5.0",
    "date": "2026-12-18",
    "notes": [
