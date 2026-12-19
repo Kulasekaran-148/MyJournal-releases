@@ -1,11 +1,11 @@
 {
-  "version": "0.5.2",
+  "version": "0.5.3",
   "date": "2026-12-19",
-  "notes": ["While you write on a phone, the line you're typing stays in view above the keyboard.", "Leaving the app in the middle of writing no longer makes a \"conflict copy\" of the page when you come back.", "After unlocking, MyJournal goes back to where you were: the page you were writing, with the cursor where you left it.", "Press and hold a page in the timeline to choose it, tap more to add them, then move them to the trash together. Undo brings them back."],
+  "notes": ["On phones, the logo and MyJournal now sit at the top left of the timeline.", "Pictures in the timeline sit at the right edge; a favourite's heart now rides on its picture's corner."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.2/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.2/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.2/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.2/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal-windows-setup.exe"
   }
 }

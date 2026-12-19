@@ -1,6 +1,32 @@
 {
  "releases": [
   {
+   "version": "0.5.3",
+   "date": "2026-12-19",
+   "notes": [
+    "On phones, the logo and MyJournal now sit at the top left of the timeline.",
+    "Pictures in the timeline sit at the right edge; a favourite's heart now rides on its picture's corner."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal.apk",
+     "sha256": "61b92428fecd6c59f7935fcad3c41753fbef1e121b472b900d549cd688ae44bd"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal-linux.deb",
+     "sha256": "3ae94fe6cc91a189c774e35f38c6c14e7689bbc249e4c6a45eb88abb3943e95b"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal-linux.AppImage",
+     "sha256": "b4dd6ee877d34884fd736429a41915b958ebfa714764a53251058fbbc0387567"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal-windows-setup.exe",
+     "sha256": "4f03bb906a76eeb5c60632f8cae3202fd40e7cb4ec24a00e068ee7e65c79fabd"
+    }
+   }
+  },
+  {
    "version": "0.5.2",
    "date": "2026-12-19",
    "notes": [
