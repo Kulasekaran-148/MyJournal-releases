@@ -1,6 +1,37 @@
 {
  "releases": [
   {
+   "version": "0.7.0",
+   "date": "2026-12-20",
+   "notes": [
+    "Daily reminder on phones: choose a time and days in Settings › Reminder. Its Write and Add photos buttons take you straight to today's page, and it never shows anything from your journal.",
+    "The reminder can suggest the photos you took today, already ticked, if you allow access to your photos. It can also stay silent on days you have already written.",
+    "Adding photos is much quicker to the eye: each one shows at once and is saved in the background while you keep writing or go to another page.",
+    "Trash is now beside Calendar, and on phones you can swipe left and right between Timeline, Calendar and Trash.",
+    "The journal list on the day page can add a journal, and change the name and colour of one.",
+    "Moods in Settings are now a list that opens on a tap. Change or delete each one there; deleting first tells you how many entries use it.",
+    "Settings › Sync with Google Drive shows how much space MyJournal uses there, with text, photos and videos apart."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.7.0/MyJournal.apk",
+     "sha256": "d06604c0d565c26693acbe2051a9fdf511189024ddded596a303634328404845"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.7.0/MyJournal-linux.deb",
+     "sha256": "92a5b59f487763f24176709c1255064600f3fcf098a11106096e79f485933adb"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.7.0/MyJournal-linux.AppImage",
+     "sha256": "c08af9ad93ae2270321cc410fac2a05de311853d6c5933fb12cb2dd7e50143bb"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.7.0/MyJournal-windows-setup.exe",
+     "sha256": "efc5b65a3222d561db45ad3ec2ee0ca21671e1dfec80b3acadd3768546acaf3e"
+    }
+   }
+  },
+  {
    "version": "0.6.0",
    "date": "2026-12-20",
    "notes": [
