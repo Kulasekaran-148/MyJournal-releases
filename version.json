@@ -1,11 +1,11 @@
 {
-  "version": "0.5.3",
-  "date": "2026-12-19",
-  "notes": ["On phones, the logo and MyJournal now sit at the top left of the timeline.", "Pictures in the timeline sit at the right edge; a favourite's heart now rides on its picture's corner."],
+  "version": "0.6.0",
+  "date": "2026-12-20",
+  "notes": ["Please update MyJournal on all your devices: older versions don't know moods you add or pages you delete for good.", "The logo and the name MyJournal are bigger, bold and in your accent colour.", "The day page shows when you wrote: a new page starts with the time, and the clock button at the bottom starts a new time mark.", "The journal stands beside the weekday on the day page. Tap it to move the page to another journal.", "Swipe up from the bottom bar of a day page to open its options, and swipe them down to close.", "Add your own moods, with a name and an emoji: choose Add new in the mood list, or use the new Moods part of Settings, where you can also rename and remove any mood.", "The journal picker moved from the top of the timeline into the search filters on phones. On computers it stays in the sidebar.", "The photo counter and the star now fade in and out together with the arrows.", "The trash looks like the timeline. Press and hold to choose pages, then restore them or delete them permanently, or empty the trash.", "Removing a journal that has pages now asks where they should go: to another journal or to the trash. You can also just rename the journal.", "Settings has a new Contact us part, and Lock is now called Security.", "Search shows how many entries it found at the right."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.5.3/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.6.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.6.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.6.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.6.0/MyJournal-windows-setup.exe"
   }
 }
