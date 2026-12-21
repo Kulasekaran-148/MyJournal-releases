@@ -1,6 +1,38 @@
 {
  "releases": [
   {
+   "version": "0.9.0",
+   "date": "2026-12-21",
+   "notes": [
+    "Import from Diaro: Settings › Export, restore, import and PDF › Import from Diaro reads a Diaro backup made without a password. It shows what it will add before anything changes.",
+    "Each Diaro folder becomes a journal with its name and colour, and entries without a folder go to a journal called Diaro. A day's entries share one page, each under the time it was written.",
+    "Imported pages keep their mood (the lowest of the day), tags, places, weather and photos. A day that already has a page gets the Diaro entries added below what is there.",
+    "Importing the same backup again adds only what is new, so if an import stops you can choose the backup again to finish it.",
+    "Pages can show where you were and the weather. Lists show them on a line at the bottom of each entry, and the day page shows them above the title; tap there for the full address.",
+    "Add or change a page's place in the page options (•••). Search finds pages by place too.",
+    "A photo replaced by an edit is no longer uploaded again by a device that still had it.",
+    "Please update MyJournal on all your devices: older versions drop a page's places and weather when you edit it there."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal.apk",
+     "sha256": "94db88549687353dd5f727d3debfa84fb9f89a4f5f74e4c78302cfd765f3b302"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal-linux.deb",
+     "sha256": "e559ecdfe729d7d29de0e1392beb331b59e800cd5d68bd874dc98b5305bcafa9"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal-linux.AppImage",
+     "sha256": "4821df4127b263cf668fa0182f9a5d734f5c4b473206881a1b1edc5272aee612"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal-windows-setup.exe",
+     "sha256": "a3ff2838999879c212161554d12b9ade3089159b936bf6ba654bc3491bc68c7c"
+    }
+   }
+  },
+  {
    "version": "0.8.0",
    "date": "2026-12-21",
    "notes": [

@@ -1,11 +1,11 @@
 {
-  "version": "0.8.0",
+  "version": "0.9.0",
   "date": "2026-12-21",
-  "notes": ["Your streak shows at the right end of the sync line: how many days in a row you have written. It keeps going until the end of today, so there is still time to write.", "The daily reminder now changes its words from day to day, and mentions your streak when you have one. It shows only the number, never anything you wrote.", "Edit a photo: open it and tap Edit to change its brightness, contrast and saturation, crop it, mirror it or flip it. Undo and redo step through your changes.", "Saving an edited photo replaces the old one, so it doesn't take twice the space. The old photo is deleted from this device, from Google Drive and from your other devices. Leaving without saving changes nothing.", "Colours you pick now apply in both Dark and Light. The other mode gets the same colours, made lighter or darker so they stay easy to read. Colours you picked before get their matching version too.", "Please update MyJournal on all your devices, so each one deletes the old copies of edited photos."],
+  "notes": ["Import from Diaro: Settings \u203a Export, restore, import and PDF \u203a Import from Diaro reads a Diaro backup made without a password. It shows what it will add before anything changes.", "Each Diaro folder becomes a journal with its name and colour, and entries without a folder go to a journal called Diaro. A day's entries share one page, each under the time it was written.", "Imported pages keep their mood (the lowest of the day), tags, places, weather and photos. A day that already has a page gets the Diaro entries added below what is there.", "Importing the same backup again adds only what is new, so if an import stops you can choose the backup again to finish it.", "Pages can show where you were and the weather. Lists show them on a line at the bottom of each entry, and the day page shows them above the title; tap there for the full address.", "Add or change a page's place in the page options (\u2022\u2022\u2022). Search finds pages by place too.", "A photo replaced by an edit is no longer uploaded again by a device that still had it.", "Please update MyJournal on all your devices: older versions drop a page's places and weather when you edit it there."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal-windows-setup.exe"
   }
 }
