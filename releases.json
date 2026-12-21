@@ -1,6 +1,34 @@
 {
  "releases": [
   {
+   "version": "0.11.0",
+   "date": "2026-12-21",
+   "notes": [
+    "On the phone, your photos and videos now wait for Wi-Fi before they upload to Google Drive, as downloads already did. Text and small previews still sync over any connection.",
+    "To use mobile data for them too, turn on \"Photos and videos on mobile data\" in Settings › Sync with Google Drive. If you had turned on \"Download videos on mobile data\", it stays on and now covers both directions.",
+    "The sync line says how many photos or videos are waiting for Wi-Fi.",
+    "A photo that another device has not sent yet shows its small preview instead of an error."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.11.0/MyJournal.apk",
+     "sha256": "49a52fe543453d8ba2a940ddaa9170d5f5cceecd670388e0c7ea5cddbb99d95c"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.11.0/MyJournal-linux.deb",
+     "sha256": "92c1d197567052fb6b260095a055cf6f5da0845847fe82e9b7eb4b152d1220b3"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.11.0/MyJournal-linux.AppImage",
+     "sha256": "8f7a75bdd7fe29ac9ef7e06abad3c2fe6f2196ed0c6b556d69b7b19e160f8fec"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.11.0/MyJournal-windows-setup.exe",
+     "sha256": "f4db9f1a831982d8c151d3b803cedf05d3567dd2be082852cb65e3272593769c"
+    }
+   }
+  },
+  {
    "version": "0.10.0",
    "date": "2026-12-21",
    "notes": [

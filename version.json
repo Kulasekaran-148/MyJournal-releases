@@ -1,11 +1,11 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "date": "2026-12-21",
-  "notes": ["Adding photos on the phone is much faster: a photo that took about five seconds now takes less than half a second.", "Importing from Diaro is much faster too, because several photos are worked on at once and small ones are kept as they are.", "The Diaro import says how long it will take before you start, and how long is left while it runs.", "On the phone, the Diaro import carries on in the background with a notification, so you can use other apps. Just don't swipe MyJournal away from your recent apps.", "If you leave the app during an import, the journal locks when the import ends instead of stopping it, unless you turned off locking when you leave.", "A small JPEG photo you add keeps its full quality; its place and camera details are still removed.", "On the phone, long uploads to Google Drive should no longer pause about a minute after you leave the app."],
+  "notes": ["On the phone, your photos and videos now wait for Wi-Fi before they upload to Google Drive, as downloads already did. Text and small previews still sync over any connection.", "To use mobile data for them too, turn on \"Photos and videos on mobile data\" in Settings \u203a Sync with Google Drive. If you had turned on \"Download videos on mobile data\", it stays on and now covers both directions.", "The sync line says how many photos or videos are waiting for Wi-Fi.", "A photo that another device has not sent yet shows its small preview instead of an error."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.11.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.11.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.11.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.11.0/MyJournal-windows-setup.exe"
   }
 }
