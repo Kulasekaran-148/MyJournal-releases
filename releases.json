@@ -1,6 +1,36 @@
 {
  "releases": [
   {
+   "version": "0.8.0",
+   "date": "2026-12-21",
+   "notes": [
+    "Your streak shows at the right end of the sync line: how many days in a row you have written. It keeps going until the end of today, so there is still time to write.",
+    "The daily reminder now changes its words from day to day, and mentions your streak when you have one. It shows only the number, never anything you wrote.",
+    "Edit a photo: open it and tap Edit to change its brightness, contrast and saturation, crop it, mirror it or flip it. Undo and redo step through your changes.",
+    "Saving an edited photo replaces the old one, so it doesn't take twice the space. The old photo is deleted from this device, from Google Drive and from your other devices. Leaving without saving changes nothing.",
+    "Colours you pick now apply in both Dark and Light. The other mode gets the same colours, made lighter or darker so they stay easy to read. Colours you picked before get their matching version too.",
+    "Please update MyJournal on all your devices, so each one deletes the old copies of edited photos."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal.apk",
+     "sha256": "118590d58c71bf660215f3e3ed62d84a5f77973bd71a6446da124bb67de1ee9e"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal-linux.deb",
+     "sha256": "cc6ee1075217d7df742c49d040233e0c167e760000d75b7093ca8cc0610b6876"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal-linux.AppImage",
+     "sha256": "c3255be51f85794bbc6ec73e11d3f257de546b462e86ea41e6471499307ce856"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal-windows-setup.exe",
+     "sha256": "faed1c590e4f097b591601e90f897ab3029cba47ee84b6e7e6c329ab2f47c24d"
+    }
+   }
+  },
+  {
    "version": "0.7.0",
    "date": "2026-12-20",
    "notes": [

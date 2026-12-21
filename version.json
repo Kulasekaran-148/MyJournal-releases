@@ -1,11 +1,11 @@
 {
-  "version": "0.7.0",
-  "date": "2026-12-20",
-  "notes": ["Daily reminder on phones: choose a time and days in Settings \u203a Reminder. Its Write and Add photos buttons take you straight to today's page, and it never shows anything from your journal.", "The reminder can suggest the photos you took today, already ticked, if you allow access to your photos. It can also stay silent on days you have already written.", "Adding photos is much quicker to the eye: each one shows at once and is saved in the background while you keep writing or go to another page.", "Trash is now beside Calendar, and on phones you can swipe left and right between Timeline, Calendar and Trash.", "The journal list on the day page can add a journal, and change the name and colour of one.", "Moods in Settings are now a list that opens on a tap. Change or delete each one there; deleting first tells you how many entries use it.", "Settings \u203a Sync with Google Drive shows how much space MyJournal uses there, with text, photos and videos apart."],
+  "version": "0.8.0",
+  "date": "2026-12-21",
+  "notes": ["Your streak shows at the right end of the sync line: how many days in a row you have written. It keeps going until the end of today, so there is still time to write.", "The daily reminder now changes its words from day to day, and mentions your streak when you have one. It shows only the number, never anything you wrote.", "Edit a photo: open it and tap Edit to change its brightness, contrast and saturation, crop it, mirror it or flip it. Undo and redo step through your changes.", "Saving an edited photo replaces the old one, so it doesn't take twice the space. The old photo is deleted from this device, from Google Drive and from your other devices. Leaving without saving changes nothing.", "Colours you pick now apply in both Dark and Light. The other mode gets the same colours, made lighter or darker so they stay easy to read. Colours you picked before get their matching version too.", "Please update MyJournal on all your devices, so each one deletes the old copies of edited photos."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.7.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.7.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.7.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.7.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.8.0/MyJournal-windows-setup.exe"
   }
 }
