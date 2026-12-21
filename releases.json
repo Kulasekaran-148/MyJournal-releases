@@ -1,6 +1,37 @@
 {
  "releases": [
   {
+   "version": "0.10.0",
+   "date": "2026-12-21",
+   "notes": [
+    "Adding photos on the phone is much faster: a photo that took about five seconds now takes less than half a second.",
+    "Importing from Diaro is much faster too, because several photos are worked on at once and small ones are kept as they are.",
+    "The Diaro import says how long it will take before you start, and how long is left while it runs.",
+    "On the phone, the Diaro import carries on in the background with a notification, so you can use other apps. Just don't swipe MyJournal away from your recent apps.",
+    "If you leave the app during an import, the journal locks when the import ends instead of stopping it, unless you turned off locking when you leave.",
+    "A small JPEG photo you add keeps its full quality; its place and camera details are still removed.",
+    "On the phone, long uploads to Google Drive should no longer pause about a minute after you leave the app."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal.apk",
+     "sha256": "94bfd9e2f2d8961c33c742c60a4b5bc972a3e465071d55647b9f411adf808c56"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal-linux.deb",
+     "sha256": "d94a356c801cf52ba4cf6199570394dd09a21203c142127953fa2970afeec774"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal-linux.AppImage",
+     "sha256": "2d47b7a329a4ad75c8f8bb92354a92d3323eec3fbfa5c0c81c4315a3c95cf4eb"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal-windows-setup.exe",
+     "sha256": "86b89fabf07f4ad16d6ee633ebaf3fe088e3fa47d8b90a08b74458931e28dd5d"
+    }
+   }
+  },
+  {
    "version": "0.9.0",
    "date": "2026-12-21",
    "notes": [

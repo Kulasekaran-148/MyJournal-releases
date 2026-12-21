@@ -1,11 +1,11 @@
 {
-  "version": "0.9.0",
+  "version": "0.10.0",
   "date": "2026-12-21",
-  "notes": ["Import from Diaro: Settings \u203a Export, restore, import and PDF \u203a Import from Diaro reads a Diaro backup made without a password. It shows what it will add before anything changes.", "Each Diaro folder becomes a journal with its name and colour, and entries without a folder go to a journal called Diaro. A day's entries share one page, each under the time it was written.", "Imported pages keep their mood (the lowest of the day), tags, places, weather and photos. A day that already has a page gets the Diaro entries added below what is there.", "Importing the same backup again adds only what is new, so if an import stops you can choose the backup again to finish it.", "Pages can show where you were and the weather. Lists show them on a line at the bottom of each entry, and the day page shows them above the title; tap there for the full address.", "Add or change a page's place in the page options (\u2022\u2022\u2022). Search finds pages by place too.", "A photo replaced by an edit is no longer uploaded again by a device that still had it.", "Please update MyJournal on all your devices: older versions drop a page's places and weather when you edit it there."],
+  "notes": ["Adding photos on the phone is much faster: a photo that took about five seconds now takes less than half a second.", "Importing from Diaro is much faster too, because several photos are worked on at once and small ones are kept as they are.", "The Diaro import says how long it will take before you start, and how long is left while it runs.", "On the phone, the Diaro import carries on in the background with a notification, so you can use other apps. Just don't swipe MyJournal away from your recent apps.", "If you leave the app during an import, the journal locks when the import ends instead of stopping it, unless you turned off locking when you leave.", "A small JPEG photo you add keeps its full quality; its place and camera details are still removed.", "On the phone, long uploads to Google Drive should no longer pause about a minute after you leave the app."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.9.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.10.0/MyJournal-windows-setup.exe"
   }
 }
