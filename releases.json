@@ -1,6 +1,38 @@
 {
  "releases": [
   {
+   "version": "0.12.0",
+   "date": "2026-12-23",
+   "notes": [
+    "Choose your fonts in Settings › Appearance: one for the app (System font) and one for what you write (Page text font), with book, typewriter and handwriting styles.",
+    "Add your own fonts: choose a font file, or the ZIP you downloaded from Google Fonts. They sync to your other devices and work offline.",
+    "PDFs now use your page text font.",
+    "Today's page offers a question while nothing is written yet. Answer it, ask for another or hide it for the day; turn it off in Settings › Writing.",
+    "On the phone, share photos, videos, links or text from any app to MyJournal: add a few words, pick the day and the journal, and tap Add.",
+    "Quotes show with a line beside them instead of a > sign, and PDFs no longer leave out web addresses written in the text.",
+    "Unlocking is faster when nothing has changed since the last time.",
+    "Pages with only photos no longer show \"Photos\" as their title in lists."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.12.0/MyJournal.apk",
+     "sha256": "b04b56ba26be90e19390b0278acd6cb84787352c71fe059e42660c7b027bfd4b"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.12.0/MyJournal-linux.deb",
+     "sha256": "005e63c299716ee2f570bb04f48f43164170cc592bdc3233fb86edd87720559a"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.12.0/MyJournal-linux.AppImage",
+     "sha256": "8362dfa94a7c920a3616db14b4098bcf8d4ddae8c7ef218f258ea231a6916526"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.12.0/MyJournal-windows-setup.exe",
+     "sha256": "11722a00a7fd1e2be3f20eb7175b417d21c0d7bd3887395b332d73c5e1c8519c"
+    }
+   }
+  },
+  {
    "version": "0.11.0",
    "date": "2026-12-21",
    "notes": [
