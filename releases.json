@@ -1,6 +1,36 @@
 {
  "releases": [
   {
+   "version": "0.13.0",
+   "date": "2026-12-23",
+   "notes": [
+    "New Gallery tab: all your photos and videos in one place, the newest first. Tap one to see it full screen and swipe through the rest; Open page takes you to its day.",
+    "Pinch in the gallery to change the size, from one photo in a row to a whole year at a glance. There are also − and + buttons, and on computers Ctrl + scroll or Ctrl + Alt + 1 to 6.",
+    "New page, Your year: every day of the year as a square, with your pages, words, longest streak, words each month, the days you write, photos of the year, top tags and top places. Tap your streak on the phone, or choose Your year in the sidebar on a computer.",
+    "Its Moods side shows how each day felt, your mood over the year, and which tags go with better or harder days. Moods you added yourself are left out there, as they have no place between Awful and Great.",
+    "Go back to earlier years with the arrows beside the year.",
+    "On the phone, bars that stay at the top while you scroll no longer slide under the clock."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal.apk",
+     "sha256": "534ff26504058652980004b207b1454899fa1bd1bbbf7a1afa261b55e2d3e3e1"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal-linux.deb",
+     "sha256": "8c58cd18a9cf7b2b40fe7edb3fa39ef31e0ec734372ce05049dfd1cc00a68d01"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal-linux.AppImage",
+     "sha256": "c90d0e527b7fe8e4d625d80a454cbab111426cad327beeac3e7dec00c3f31849"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal-windows-setup.exe",
+     "sha256": "12d03ad0ac871062276e0b5a9906673efb10e4f8c659f706b81be0a0e2b5f9e1"
+    }
+   }
+  },
+  {
    "version": "0.12.0",
    "date": "2026-12-23",
    "notes": [

@@ -1,11 +1,11 @@
 {
-  "version": "0.12.0",
+  "version": "0.13.0",
   "date": "2026-12-23",
-  "notes": ["Choose your fonts in Settings \u203a Appearance: one for the app (System font) and one for what you write (Page text font), with book, typewriter and handwriting styles.", "Add your own fonts: choose a font file, or the ZIP you downloaded from Google Fonts. They sync to your other devices and work offline.", "PDFs now use your page text font.", "Today's page offers a question while nothing is written yet. Answer it, ask for another or hide it for the day; turn it off in Settings \u203a Writing.", "On the phone, share photos, videos, links or text from any app to MyJournal: add a few words, pick the day and the journal, and tap Add.", "Quotes show with a line beside them instead of a > sign, and PDFs no longer leave out web addresses written in the text.", "Unlocking is faster when nothing has changed since the last time.", "Pages with only photos no longer show \"Photos\" as their title in lists."],
+  "notes": ["New Gallery tab: all your photos and videos in one place, the newest first. Tap one to see it full screen and swipe through the rest; Open page takes you to its day.", "Pinch in the gallery to change the size, from one photo in a row to a whole year at a glance. There are also \u2212 and + buttons, and on computers Ctrl + scroll or Ctrl + Alt + 1 to 6.", "New page, Your year: every day of the year as a square, with your pages, words, longest streak, words each month, the days you write, photos of the year, top tags and top places. Tap your streak on the phone, or choose Your year in the sidebar on a computer.", "Its Moods side shows how each day felt, your mood over the year, and which tags go with better or harder days. Moods you added yourself are left out there, as they have no place between Awful and Great.", "Go back to earlier years with the arrows beside the year.", "On the phone, bars that stay at the top while you scroll no longer slide under the clock."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.12.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.12.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.12.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.12.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal-windows-setup.exe"
   }
 }
