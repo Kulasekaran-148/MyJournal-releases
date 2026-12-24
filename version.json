@@ -1,11 +1,11 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "date": "2026-12-24",
-  "notes": ["New Map tab: see the places you wrote about, with the number of pages at each. Tap one for its pages; places close together join until you zoom in.", "The map comes from the internet, so it stays off until you choose Show the map. It never gets your pages, photos or dates.", "Places you typed by name are found for you if you allow it; only the name is sent. Names such as Home are never sent: put them on the map yourself with Choose the spot. Both switches are in Settings \u203a Map.", "On Android, a home-screen widget shows your streak and whether you wrote today, with buttons to write, add photos or take a photo. It comes in two sizes and shows nothing from your pages. The app lock still comes first.", "Type # on a page and tags you used before are suggested, the most used first. A small slip such as #famly suggests #family.", "Settings, Contact us: Send a mail now writes to myjournal.app.help@gmail.com.", "On computers, links such as Report a problem and the download page open in your browser.", "Your year, Moods: choose one mood and see its days. Moods you added yourself are now counted too."],
+  "notes": ["Sync no longer takes a line on the page. A small cloud flies down from the top when something is sent or fetched, turns while it works, shows a tick, and leaves.", "The cloud also says when photos wait for Wi-Fi, when you are offline, or when Google needs you to sign in. It stays away while you write, and says nothing when there was nothing to sync.", "Settings, Sync with Google Drive: a progress bar shows how much has been sent or fetched, in MB and in photos and videos.", "A new device fetches all its photos and videos in one go, instead of a part every two minutes.", "Your streak is now just a flame and the number, beside the month on the phone. Tap it for Your year.", "The welcome screen shows the logo and name in the accent colour."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.14.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.14.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.14.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.14.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.15.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.15.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.15.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.15.0/MyJournal-windows-setup.exe"
   }
 }
