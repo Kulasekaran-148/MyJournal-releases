@@ -1,6 +1,33 @@
 {
  "releases": [
   {
+   "version": "0.13.1",
+   "date": "2026-12-24",
+   "notes": [
+    "The gallery scrolls smoothly: photos load in the background and appear one after the other along each row.",
+    "Opening an old photo from the gallery no longer shows a black screen, and a small version shows at once while the full one loads.",
+    "Swiping between photos in full screen no longer switches to another tab by accident."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.1/MyJournal.apk",
+     "sha256": "45e8300a7a961f85bdaec444b686d22133e1b0ebacdb7927a11246cf29ad80ce"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.1/MyJournal-linux.deb",
+     "sha256": "7e1905ace2b349a6d3eed45b1349448282cc837e816d702517ac643016ce9416"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.1/MyJournal-linux.AppImage",
+     "sha256": "8801313c63264bbb24fbe7a059bc2d7c685527719ac694158865b926914e9b2d"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.1/MyJournal-windows-setup.exe",
+     "sha256": "e993055a67136fd37d73583f7ba021e351f0caec449baac251eb1ea4a572d859"
+    }
+   }
+  },
+  {
    "version": "0.13.0",
    "date": "2026-12-23",
    "notes": [

@@ -1,0 +1,1 @@
+onmessage=e=>{if(`revoke`in e.data)return URL.revokeObjectURL(e.data.revoke);let{n:t,bytes:n,type:r}=e.data;postMessage({n:t,url:URL.createObjectURL(new Blob([n],{type:r}))})};

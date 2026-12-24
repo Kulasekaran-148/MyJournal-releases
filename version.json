@@ -1,11 +1,11 @@
 {
-  "version": "0.13.0",
-  "date": "2026-12-23",
-  "notes": ["New Gallery tab: all your photos and videos in one place, the newest first. Tap one to see it full screen and swipe through the rest; Open page takes you to its day.", "Pinch in the gallery to change the size, from one photo in a row to a whole year at a glance. There are also \u2212 and + buttons, and on computers Ctrl + scroll or Ctrl + Alt + 1 to 6.", "New page, Your year: every day of the year as a square, with your pages, words, longest streak, words each month, the days you write, photos of the year, top tags and top places. Tap your streak on the phone, or choose Your year in the sidebar on a computer.", "Its Moods side shows how each day felt, your mood over the year, and which tags go with better or harder days. Moods you added yourself are left out there, as they have no place between Awful and Great.", "Go back to earlier years with the arrows beside the year.", "On the phone, bars that stay at the top while you scroll no longer slide under the clock."],
+  "version": "0.13.1",
+  "date": "2026-12-24",
+  "notes": ["The gallery scrolls smoothly: photos load in the background and appear one after the other along each row.", "Opening an old photo from the gallery no longer shows a black screen, and a small version shows at once while the full one loads.", "Swiping between photos in full screen no longer switches to another tab by accident."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.1/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.1/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.1/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.13.1/MyJournal-windows-setup.exe"
   }
 }
