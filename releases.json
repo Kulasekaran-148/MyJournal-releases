@@ -1,6 +1,38 @@
 {
  "releases": [
   {
+   "version": "0.14.0",
+   "date": "2026-12-24",
+   "notes": [
+    "New Map tab: see the places you wrote about, with the number of pages at each. Tap one for its pages; places close together join until you zoom in.",
+    "The map comes from the internet, so it stays off until you choose Show the map. It never gets your pages, photos or dates.",
+    "Places you typed by name are found for you if you allow it; only the name is sent. Names such as Home are never sent: put them on the map yourself with Choose the spot. Both switches are in Settings › Map.",
+    "On Android, a home-screen widget shows your streak and whether you wrote today, with buttons to write, add photos or take a photo. It comes in two sizes and shows nothing from your pages. The app lock still comes first.",
+    "Type # on a page and tags you used before are suggested, the most used first. A small slip such as #famly suggests #family.",
+    "Settings, Contact us: Send a mail now writes to myjournal.app.help@gmail.com.",
+    "On computers, links such as Report a problem and the download page open in your browser.",
+    "Your year, Moods: choose one mood and see its days. Moods you added yourself are now counted too."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.14.0/MyJournal.apk",
+     "sha256": "d8a7f1003a9a5fc6e572ddc80d4042bf1925802569e90565ec3beaf73c89b784"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.14.0/MyJournal-linux.deb",
+     "sha256": "beadfd32103b47a3b3fdfdcac21cde1d8106f6476691717d349f69aa53747d50"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.14.0/MyJournal-linux.AppImage",
+     "sha256": "032d7b15bec9e560b0d4f763eb4912e42f5376f141a022921ce790556d2bacc3"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.14.0/MyJournal-windows-setup.exe",
+     "sha256": "e64df8c5e80dee901746e17b073f820fa6d9bd6e0c55c08dd9458b9ad1bf952a"
+    }
+   }
+  },
+  {
    "version": "0.13.1",
    "date": "2026-12-24",
    "notes": [
