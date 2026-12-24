@@ -1,11 +1,11 @@
 {
-  "version": "0.15.0",
-  "date": "2026-12-24",
-  "notes": ["Sync no longer takes a line on the page. A small cloud flies down from the top when something is sent or fetched, turns while it works, shows a tick, and leaves.", "The cloud also says when photos wait for Wi-Fi, when you are offline, or when Google needs you to sign in. It stays away while you write, and says nothing when there was nothing to sync.", "Settings, Sync with Google Drive: a progress bar shows how much has been sent or fetched, in MB and in photos and videos.", "A new device fetches all its photos and videos in one go, instead of a part every two minutes.", "Your streak is now just a flame and the number, beside the month on the phone. Tap it for Your year.", "The welcome screen shows the logo and name in the accent colour."],
+  "version": "0.16.0",
+  "date": "2026-12-25",
+  "notes": ["Opening a day, Settings, Search and other pages now slides them in from the right on the phone, and Back slides them away. On a computer, pages change with a soft fade.", "The very first time the app is opened, the logo comes alive: the sun rises, birds fly in, the walker takes a step and the pen writes. It then moves to the top for three short screens about the app, and stays there while you choose your password. Skip is always there.", "If your device is set to reduce motion, none of this moves."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.15.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.15.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.15.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.15.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal-windows-setup.exe"
   }
 }

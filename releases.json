@@ -1,6 +1,33 @@
 {
  "releases": [
   {
+   "version": "0.16.0",
+   "date": "2026-12-24",
+   "notes": [
+    "Opening a day, Settings, Search and other pages now slides them in from the right on the phone, and Back slides them away. On a computer, pages change with a soft fade.",
+    "The very first time the app is opened, the logo comes alive: the sun rises, birds fly in, the walker takes a step and the pen writes. It then moves to the top for three short screens about the app, and stays there while you choose your password. Skip is always there.",
+    "If your device is set to reduce motion, none of this moves."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal.apk",
+     "sha256": "b23af4802234f041819d8f26c5470ad00dc04eb31ff026acb8a88f0ca26bef13"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal-linux.deb",
+     "sha256": "f0618c055a70abed0bd9fa3692020b87ba6cf6c9e725b3851ae021aa3b1f3fc1"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal-linux.AppImage",
+     "sha256": "05b79126a9553b6376f06493d260399a7fb365559e03e7155c67b4e6b7e42424"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal-windows-setup.exe",
+     "sha256": "6ad5e722465dfc6a499487aeaea133efca599d01f1cfbace846923c3b4cbf691"
+    }
+   }
+  },
+  {
    "version": "0.15.0",
    "date": "2026-12-24",
    "notes": [
