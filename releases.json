@@ -1,6 +1,31 @@
 {
  "releases": [
   {
+   "version": "0.17.0",
+   "date": "2026-12-26",
+   "notes": [
+    "A photo grows out of its place when you open it full screen, and goes back into it when you close it.",
+    "On a phone, a day opens out of its row in the timeline, and Back returns it there.",
+    "The line under Timeline, Calendar, Gallery, Map and Trash slides along with your finger.",
+    "The mood faces move: once when you open the list, and once when you pick one. The heart pops when you mark a favourite.",
+    "The flame flickers when today's page makes your streak longer.",
+    "Pages moved to the trash slide out and the rest close the gap; Undo slides them back in.",
+    "Drawers rise with a small spring, follow your finger, and slide down when they close.",
+    "Your year fills in week by week, and its bars grow as you reach them.",
+    "Unlocking opens the lock screen into your journal.",
+    "If your device is set to reduce motion, none of this moves.",
+    "On Android, the fingerprint prompt now appears by itself when you come back to the locked app.",
+    "The colour sliders in Settings, Colours, Advanced always show the same colours, whatever you have picked.",
+    "The lock in the first screens about the app is a little smaller."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.17.0/MyJournal.apk",
+     "sha256": "3d170d7a0523bc4f51aa7183515e7068cc132c49c3565f8d23a993c05576fd1c"
+    }
+   }
+  },
+  {
    "version": "0.16.3",
    "date": "2026-12-25",
    "notes": [
