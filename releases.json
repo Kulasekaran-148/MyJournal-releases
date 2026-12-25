@@ -1,6 +1,33 @@
 {
  "releases": [
   {
+   "version": "0.16.1",
+   "date": "2026-12-25",
+   "notes": [
+    "Swiping between Timeline, Calendar, Gallery, Map and Trash now shows the next one right beside the page, moving with your finger the whole way.",
+    "Going back to the timeline returns you to the place you left, with the older days you had opened, instead of the top.",
+    "A tap right after a swipe is no longer missed."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal.apk",
+     "sha256": "ad571d2cb7b21adc85136cf19604d34744c1702c14fd5fd3bc73d3e8e9aae50d"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-linux.deb",
+     "sha256": "a5bf84498ac206477f023290adec33fe9d3423d0822a6d573deb62aafb76861b"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-linux.AppImage",
+     "sha256": "2a3763800c165d07447bdb8b782570b3335957a7ae005cbcd6ff75d736732cdc"
+    },
+    "windows": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-windows-setup.exe",
+     "sha256": "73532ee7aeab69c40777b6113561efa2c9052136d294dba849495a0be1185776"
+    }
+   }
+  },
+  {
    "version": "0.16.0",
    "date": "2026-12-24",
    "notes": [

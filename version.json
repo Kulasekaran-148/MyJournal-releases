@@ -1,11 +1,11 @@
 {
-  "version": "0.16.0",
+  "version": "0.16.1",
   "date": "2026-12-25",
-  "notes": ["Opening a day, Settings, Search and other pages now slides them in from the right on the phone, and Back slides them away. On a computer, pages change with a soft fade.", "The very first time the app is opened, the logo comes alive: the sun rises, birds fly in, the walker takes a step and the pen writes. It then moves to the top for three short screens about the app, and stays there while you choose your password. Skip is always there.", "If your device is set to reduce motion, none of this moves."],
+  "notes": ["Swiping between Timeline, Calendar, Gallery, Map and Trash now shows the next one right beside the page, moving with your finger the whole way.", "Going back to the timeline returns you to the place you left, with the older days you had opened, instead of the top.", "A tap right after a swipe is no longer missed."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal-linux.AppImage",
-    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.0/MyJournal-windows-setup.exe"
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-linux.AppImage",
+    "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-windows-setup.exe"
   }
 }
