@@ -1,6 +1,21 @@
 {
  "releases": [
   {
+   "version": "0.16.3",
+   "date": "2026-12-25",
+   "notes": [
+    "Add photos on the reminder now opens today's page and the photos also when the app has to be unlocked first.",
+    "Typing is smoother: the page does less work for each letter, and saving and syncing no longer do heavy work in every short pause.",
+    "On Android, Back from Calendar, Gallery, Map or Trash now goes to the timeline instead of leaving the app."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.3/MyJournal.apk",
+     "sha256": "59ddc8f1fc443c00cf257d426587089631dd7771ef63e6e35d8a0014c9a9380c"
+    }
+   }
+  },
+  {
    "version": "0.16.1",
    "date": "2026-12-25",
    "notes": [
