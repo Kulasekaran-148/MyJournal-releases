@@ -8,7 +8,20 @@
     "Tap a journal there to change its name or colour, or to remove it. Removing one that has pages asks first whether to move them to another journal or to the trash.",
     "With typing sounds on, lamplight now also rings the bell near the end of a line, sends the carriage back when a line is full, and clicks when you switch the lamp."
    ],
-   "downloads": {}
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.20.0/MyJournal.apk",
+     "sha256": "24e57400a435638c68b8a990e34dffd583f53c338294d450470c6dc223d7507f"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.20.0/MyJournal-linux.deb",
+     "sha256": "31be9ad2f6738ba0921299d5966ed9dccdcb24dfe9fb8b9301a124010dd40bc3"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.20.0/MyJournal-linux.AppImage",
+     "sha256": "850157d1aa95254074bac09c6dfad97fbbd1bf7e877b7c2f1df314855e1d24f6"
+    }
+   }
   },
   {
    "version": "0.19.0",
