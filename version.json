@@ -1,11 +1,11 @@
 {
-  "version": "0.16.1",
-  "date": "2026-12-25",
-  "notes": ["Swiping between Timeline, Calendar, Gallery, Map and Trash now shows the next one right beside the page, moving with your finger the whole way.", "Going back to the timeline returns you to the place you left, with the older days you had opened, instead of the top.", "A tap right after a swipe is no longer missed."],
+  "version": "0.19.0",
+  "date": "2026-12-28",
+  "notes": ["Write by lamplight: tap the lamp under a page, and your words are typed on old paper in the light of a lamp that follows them. Tap it again for the usual page.", "Hold the lamp (or right-click it on a computer) to choose the light, the ink and the size of the letters, with a page to try it on. There are six moods, from candlelight to moonlight.", "If you like, hear the typewriter's keys, or rain, a fire, a caf\u00e9 or crickets while you write. They are off until you turn them on.", "On Android, adding photos now asks whether to take one with the camera or choose from the gallery.", "Settings now shows which Google account your journal syncs to.", "On Android, Back closes an open drawer instead of leaving the page.", "On Android, the bar under a short page no longer floats above the bottom of the screen."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-linux.AppImage",
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.19.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.19.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.19.0/MyJournal-linux.AppImage",
     "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-windows-setup.exe"
   }
 }

@@ -1,6 +1,43 @@
 {
  "releases": [
   {
+   "version": "0.20.0",
+   "date": "2026-12-28",
+   "notes": [
+    "Settings shows your journals in one row, however many you have. Tap it for a page with each journal's colour and number of pages.",
+    "Tap a journal there to change its name or colour, or to remove it. Removing one that has pages asks first whether to move them to another journal or to the trash.",
+    "With typing sounds on, lamplight now also rings the bell near the end of a line, sends the carriage back when a line is full, and clicks when you switch the lamp."
+   ],
+   "downloads": {}
+  },
+  {
+   "version": "0.19.0",
+   "date": "2026-12-28",
+   "notes": [
+    "Write by lamplight: tap the lamp under a page, and your words are typed on old paper in the light of a lamp that follows them. Tap it again for the usual page.",
+    "Hold the lamp (or right-click it on a computer) to choose the light, the ink and the size of the letters, with a page to try it on. There are six moods, from candlelight to moonlight.",
+    "If you like, hear the typewriter's keys, or rain, a fire, a café or crickets while you write. They are off until you turn them on.",
+    "On Android, adding photos now asks whether to take one with the camera or choose from the gallery.",
+    "Settings now shows which Google account your journal syncs to.",
+    "On Android, Back closes an open drawer instead of leaving the page.",
+    "On Android, the bar under a short page no longer floats above the bottom of the screen."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.19.0/MyJournal.apk",
+     "sha256": "5938377af13b6b25e0c36849f094fee8f0923a165ddb95e78c7e40d2dd9bbae6"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.19.0/MyJournal-linux.deb",
+     "sha256": "701cd9a6be2d271966d6955616bb23db745abef99f64b251d925a47e9c27047a"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.19.0/MyJournal-linux.AppImage",
+     "sha256": "3b941dda5b84640fb43d6f81437c0c5dac36e4fb3ff199fed9b8fac5ed21ce79"
+    }
+   }
+  },
+  {
    "version": "0.18.0",
    "date": "2026-12-28",
    "notes": [
