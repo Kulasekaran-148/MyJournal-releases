@@ -1,6 +1,23 @@
 {
  "releases": [
   {
+   "version": "0.18.0",
+   "date": "2026-12-28",
+   "notes": [
+    "On Android, you can speak instead of type: tap the microphone under a page. Pauses are fine, and \"um\" and \"uh\" are left out. In English for now.",
+    "Your voice is turned into words on the phone itself and is never sent or kept. It needs one download of 108 MB, which you can remove in Settings, Writing.",
+    "Your year now shows what goes with your better and harder days: tags, weekdays, places and the weather. Tap a line for its numbers.",
+    "Opening a day no longer shows the timeline again for a moment at the end of the movement, and the day opens at its top.",
+    "Pages now slide in and out as they were meant to, and the scene in the first screens moves again."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.18.0/MyJournal.apk",
+     "sha256": "95136970d5870316cc7a0c584f9c436e341832311cdb986a644596fe0ef180d6"
+    }
+   }
+  },
+  {
    "version": "0.17.0",
    "date": "2026-12-26",
    "notes": [
