@@ -1,11 +1,11 @@
 {
-  "version": "0.21.0",
+  "version": "0.21.1",
   "date": "2026-12-29",
-  "notes": ["The lock screen comes up much sooner when you open the app. On Android, the black screen before it is gone.", "On Android, the PIN keys and pattern dots buzz lightly under your finger, with a different buzz for a wrong code and for unlocking. PIN keys answer as soon as you touch them. The phone's touch feedback setting turns this on or off.", "On Android, holding an entry to choose it now buzzes too, as it was meant to.", "A new journal starts with a short tour of the app, one thing at a time. You can skip it at any step.", "See the tour whenever you like: Settings, About, Show me around.", "The app's version now shows under its name."],
+  "notes": ["After Restore from Google Drive on a new device, the app no longer goes blank when you open or swipe past the calendar before everything has arrived.", "Pages and photos show up as they arrive, also when the connection drops part-way.", "While a restore isn't finished, the app says that the rest is on its way, or that it will come when you're online.", "A photo that isn't on this device yet says so, and appears by itself once it arrives.", "If a screen ever fails to open, you now get a message and a way back to the timeline instead of an empty app."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.0/MyJournal-linux.AppImage",
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.1/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.1/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.1/MyJournal-linux.AppImage",
     "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-windows-setup.exe"
   }
 }

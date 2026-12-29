@@ -1,6 +1,31 @@
 {
  "releases": [
   {
+   "version": "0.21.1",
+   "date": "2026-12-29",
+   "notes": [
+    "After Restore from Google Drive on a new device, the app no longer goes blank when you open or swipe past the calendar before everything has arrived.",
+    "Pages and photos show up as they arrive, also when the connection drops part-way.",
+    "While a restore isn't finished, the app says that the rest is on its way, or that it will come when you're online.",
+    "A photo that isn't on this device yet says so, and appears by itself once it arrives.",
+    "If a screen ever fails to open, you now get a message and a way back to the timeline instead of an empty app."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.1/MyJournal.apk",
+     "sha256": "df154ace911983ee6a26ae0c3550265d58905f4e93c9f0a61e3fb4c333b87e98"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.1/MyJournal-linux.deb",
+     "sha256": "c8dae3364ca5107c41ad98545bc8bc8ff9401fcb7011b4939c69e037ff0e174a"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.1/MyJournal-linux.AppImage",
+     "sha256": "b0a08260c0a744b5857f1f08a5aaaee6b4076444d1682538912241072fff9108"
+    }
+   }
+  },
+  {
    "version": "0.21.0",
    "date": "2026-12-29",
    "notes": [
