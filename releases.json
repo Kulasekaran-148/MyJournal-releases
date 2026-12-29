@@ -1,6 +1,32 @@
 {
  "releases": [
   {
+   "version": "0.21.0",
+   "date": "2026-12-29",
+   "notes": [
+    "The lock screen comes up much sooner when you open the app. On Android, the black screen before it is gone.",
+    "On Android, the PIN keys and pattern dots buzz lightly under your finger, with a different buzz for a wrong code and for unlocking. PIN keys answer as soon as you touch them. The phone's touch feedback setting turns this on or off.",
+    "On Android, holding an entry to choose it now buzzes too, as it was meant to.",
+    "A new journal starts with a short tour of the app, one thing at a time. You can skip it at any step.",
+    "See the tour whenever you like: Settings, About, Show me around.",
+    "The app's version now shows under its name."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.0/MyJournal.apk",
+     "sha256": "f3ccaf7dc3a370859c9cd17420a6f6148309abd52777d787ff2337474c44aec2"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.0/MyJournal-linux.deb",
+     "sha256": "50a217b2cbcf8c9750cb1e64a385f2248a15e4a67595dfb79edf51f6507861ab"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.0/MyJournal-linux.AppImage",
+     "sha256": "f6d031ec7ee95e2923199917b82342d506049aaac44ce233aa25490f9e3bdc45"
+    }
+   }
+  },
+  {
    "version": "0.20.0",
    "date": "2026-12-28",
    "notes": [
