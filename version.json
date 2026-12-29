@@ -1,11 +1,11 @@
 {
-  "version": "0.21.1",
+  "version": "0.22.0",
   "date": "2026-12-29",
-  "notes": ["After Restore from Google Drive on a new device, the app no longer goes blank when you open or swipe past the calendar before everything has arrived.", "Pages and photos show up as they arrive, also when the connection drops part-way.", "While a restore isn't finished, the app says that the rest is on its way, or that it will come when you're online.", "A photo that isn't on this device yet says so, and appears by itself once it arrives.", "If a screen ever fails to open, you now get a message and a way back to the timeline instead of an empty app."],
+  "notes": ["Important days: a bell on the day page saves birthdays, anniversaries and other days you don't want to miss. They can come every year, every month or once.", "Up to three reminders for each day, at the times you choose. On Android they arrive as notifications, also while the app is closed.", "Your own types of important day, each with its own icon. They sync to your other devices.", "Important days show in the calendar, on the timeline as they come near, and on the page of the day itself.", "Zoom in on photos: pinch, double-tap or use the mouse wheel.", "The buttons in the photo viewer are never covered by the picture any more.", "The update card shows only what is new.", "The PIN screen always has six boxes and takes six digits.", "The day and night icon has the same colour as the icons beside it.", "The lamp's settings icon is gone: hold the lamp for its settings."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.1/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.1/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.21.1/MyJournal-linux.AppImage",
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.22.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.22.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.22.0/MyJournal-linux.AppImage",
     "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-windows-setup.exe"
   }
 }

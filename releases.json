@@ -1,6 +1,36 @@
 {
  "releases": [
   {
+   "version": "0.22.0",
+   "date": "2026-12-29",
+   "notes": [
+    "Important days: a bell on the day page saves birthdays, anniversaries and other days you don't want to miss. They can come every year, every month or once.",
+    "Up to three reminders for each day, at the times you choose. On Android they arrive as notifications, also while the app is closed.",
+    "Your own types of important day, each with its own icon. They sync to your other devices.",
+    "Important days show in the calendar, on the timeline as they come near, and on the page of the day itself.",
+    "Zoom in on photos: pinch, double-tap or use the mouse wheel.",
+    "The buttons in the photo viewer are never covered by the picture any more.",
+    "The update card shows only what is new.",
+    "The PIN screen always has six boxes and takes six digits.",
+    "The day and night icon has the same colour as the icons beside it.",
+    "The lamp's settings icon is gone: hold the lamp for its settings."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.22.0/MyJournal.apk",
+     "sha256": "2db9f11c2e1e15b3155bd2bfde6aa19b67dfdd7f28ca50bf00b8e5699356556d"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.22.0/MyJournal-linux.deb",
+     "sha256": "ca6e427d12ded3fecccd3c611e50dc3aac2d96643be9435e75be85831c01b96f"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.22.0/MyJournal-linux.AppImage",
+     "sha256": "c13e4fb6dd13384c9b5b9ba278627c33818fd10cc7f16729b0fc37fc4a626d70"
+    }
+   }
+  },
+  {
    "version": "0.21.1",
    "date": "2026-12-29",
    "notes": [
