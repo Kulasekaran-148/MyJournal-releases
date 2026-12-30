@@ -1,6 +1,34 @@
 {
  "releases": [
   {
+   "version": "0.23.0",
+   "date": "2026-12-30",
+   "notes": [
+    "Lamplight looks new: a lamp hangs in the top right corner among leaves, and its light falls across the paper instead of following your words.",
+    "Aim the light by dragging the lamp, or with the slider in its settings. Tap or click the lamp to open them.",
+    "On a computer, the lamp's settings open beside your page, so you see each change while you write, and the title is on the paper.",
+    "New paper, in three kinds: Aged, Cream and Stone.",
+    "Three kinds of letters: Book, Typewriter and Clean. Lamplight now starts with Book; choose Typewriter in the lamp's settings to have the old letters back.",
+    "On a phone, the lamplight page has buttons for undo, redo, headings, bold, italic, lists and checklists.",
+    "A heading right under a time is now shown large, as other headings are.",
+    "Moods, ink, letter size and sounds you had chosen are kept. The lamp's angle and spread start anew."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.23.0/MyJournal.apk",
+     "sha256": "726692438f90067024c208c0627738de36ac77d55322119b66268c9257a46aea"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.23.0/MyJournal-linux.deb",
+     "sha256": "aa833ca9edece3919b1d0f8db1905193b5c413eb08134fb9041c8c920f63efc6"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.23.0/MyJournal-linux.AppImage",
+     "sha256": "c52593fa38cd441d1f010228d990b212d9d210e9992ee78352b8781cf434788b"
+    }
+   }
+  },
+  {
    "version": "0.22.0",
    "date": "2026-12-29",
    "notes": [
