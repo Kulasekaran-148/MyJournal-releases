@@ -1,11 +1,11 @@
 {
-  "version": "0.23.0",
-  "date": "2026-12-30",
-  "notes": ["Lamplight looks new: a lamp hangs in the top right corner among leaves, and its light falls across the paper instead of following your words.", "Aim the light by dragging the lamp, or with the slider in its settings. Tap or click the lamp to open them.", "On a computer, the lamp's settings open beside your page, so you see each change while you write, and the title is on the paper.", "New paper, in three kinds: Aged, Cream and Stone.", "Three kinds of letters: Book, Typewriter and Clean. Lamplight now starts with Book; choose Typewriter in the lamp's settings to have the old letters back.", "On a phone, the lamplight page has buttons for undo, redo, headings, bold, italic, lists and checklists.", "A heading right under a time is now shown large, as other headings are.", "Moods, ink, letter size and sounds you had chosen are kept. The lamp's angle and spread start anew."],
+  "version": "0.24.0",
+  "date": "2027-01-01",
+  "notes": ["By lamplight, the lamp now stays in view on days with a picture: the page scrolls under it, and its light moves over the paper.", "The buttons for undo, headings, bold, italic, lists and checklists are now on every page you write, on phones and computers.", "Hold the H1 button to choose between three sizes of headings. On a computer you can also right-click it.", "The buttons show what your cursor is in, such as bold or a medium heading. Tapping the heading button again makes the line plain text."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.23.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.23.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.23.0/MyJournal-linux.AppImage",
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.0/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.0/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.0/MyJournal-linux.AppImage",
     "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-windows-setup.exe"
   }
 }

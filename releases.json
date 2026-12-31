@@ -1,6 +1,30 @@
 {
  "releases": [
   {
+   "version": "0.24.0",
+   "date": "2027-01-01",
+   "notes": [
+    "By lamplight, the lamp now stays in view on days with a picture: the page scrolls under it, and its light moves over the paper.",
+    "The buttons for undo, headings, bold, italic, lists and checklists are now on every page you write, on phones and computers.",
+    "Hold the H1 button to choose between three sizes of headings. On a computer you can also right-click it.",
+    "The buttons show what your cursor is in, such as bold or a medium heading. Tapping the heading button again makes the line plain text."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.0/MyJournal.apk",
+     "sha256": "1ee0717aa5a6cba3c712fdd176836c56c79fe79dc6c1a93333fbfd72a2fc0a1e"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.0/MyJournal-linux.deb",
+     "sha256": "e8c91d722dc812a59711c779e92c63e15a460bf783dcdf2130892ad4c9de3f99"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.0/MyJournal-linux.AppImage",
+     "sha256": "6b65788ddf5f70774ccb93493fe939b6d628e8d03fe0f2a784bbfb7f1bdb221b"
+    }
+   }
+  },
+  {
    "version": "0.23.0",
    "date": "2026-12-30",
    "notes": [
