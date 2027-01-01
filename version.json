@@ -1,11 +1,11 @@
 {
-  "version": "0.24.0",
-  "date": "2027-01-01",
-  "notes": ["By lamplight, the lamp now stays in view on days with a picture: the page scrolls under it, and its light moves over the paper.", "The buttons for undo, headings, bold, italic, lists and checklists are now on every page you write, on phones and computers.", "Hold the H1 button to choose between three sizes of headings. On a computer you can also right-click it.", "The buttons show what your cursor is in, such as bold or a medium heading. Tapping the heading button again makes the line plain text."],
+  "version": "0.24.1",
+  "date": "2027-01-02",
+  "notes": ["Setting up another device no longer makes conflict copies of pages you didn't change there, even if the app locks or closes partway.", "A sync that is cut short goes on from where it stopped, instead of starting from the beginning.", "Turning sync off and on again no longer makes conflict copies of pages you changed only on another device.", "A page you have open now shows the newer version when one arrives from another device, so you keep writing from there."],
   "downloads": {
-    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.0/MyJournal.apk",
-    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.0/MyJournal-linux.deb",
-    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.0/MyJournal-linux.AppImage",
+    "android": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.1/MyJournal.apk",
+    "linux": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.1/MyJournal-linux.deb",
+    "appimage": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.1/MyJournal-linux.AppImage",
     "windows": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.16.1/MyJournal-windows-setup.exe"
   }
 }

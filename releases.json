@@ -1,6 +1,30 @@
 {
  "releases": [
   {
+   "version": "0.24.1",
+   "date": "2027-01-02",
+   "notes": [
+    "Setting up another device no longer makes conflict copies of pages you didn't change there, even if the app locks or closes partway.",
+    "A sync that is cut short goes on from where it stopped, instead of starting from the beginning.",
+    "Turning sync off and on again no longer makes conflict copies of pages you changed only on another device.",
+    "A page you have open now shows the newer version when one arrives from another device, so you keep writing from there."
+   ],
+   "downloads": {
+    "android": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.1/MyJournal.apk",
+     "sha256": "20e93bcf0ec0c8ee9a90203f8566852c371826bf9ef083fdacb6d16006aec738"
+    },
+    "linux": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.1/MyJournal-linux.deb",
+     "sha256": "27c03bf7af6187dac100589bcb15b74bf3aa73b1bfdf22d409660a78a33d2829"
+    },
+    "appimage": {
+     "url": "https://github.com/Kulasekaran-148/MyJournal-releases/releases/download/v0.24.1/MyJournal-linux.AppImage",
+     "sha256": "9457ea1a5eb0bb1f0e743bc2cc6f80e630ae128221dc93aa24f9077613e49a84"
+    }
+   }
+  },
+  {
    "version": "0.24.0",
    "date": "2027-01-01",
    "notes": [
